@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#122b38"/><stop offset="1" stop-color="#204c52"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#90c6be" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="270" rx="18" fill="url(#bg)"/>
+  <rect width="1100" height="270" rx="18" fill="url(#grid)"/>
+  <g font-family="Arial,sans-serif">
+    <text x="42" y="61" fill="#86d5c2" font-size="16" letter-spacing="3">DATABASE PROJECT</text>
+    <text x="42" y="119" fill="#f3faf7" font-size="35" font-weight="bold">Бронирование</text>
+    <text x="42" y="161" fill="#f3faf7" font-size="35" font-weight="bold">столиков</text>
+    <text x="42" y="211" fill="#b7d5d1" font-size="17">От требований до PostgreSQL</text>
+    <g fill="#183641" stroke="#78b8af" stroke-width="1.5">
+      <rect x="510" y="62" width="150" height="57" rx="10"/>
+      <rect x="510" y="150" width="150" height="57" rx="10"/>
+      <rect x="729" y="104" width="165" height="62" rx="10" stroke="#f1bc72"/>
+      <rect x="947" y="104" width="119" height="62" rx="10"/>
+    </g>
+    <g fill="none" stroke="#86d5c2" stroke-width="2">
+      <path d="M660 90H694V125H729"/>
+      <path d="M660 178H694V145H729"/>
+      <path d="M894 135H947"/>
+    </g>
+    <g fill="#e9f5f2" font-size="17" text-anchor="middle">
+      <text x="585" y="97">Гость</text>
+      <text x="585" y="184">Столик</text>
+      <text x="811" y="141" fill="#f1bc72" font-weight="bold">Бронь</text>
+      <text x="1006" y="141">Отчёт</text>
+    </g>
+  </g>
+</svg>
